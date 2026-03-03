@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Kumar | DevOps & Cloud Engineer</title>
+    <meta name="description"
+        content="Portfolio of Law Kumar, a DevOps Engineer and Cloud Solutions Architect specializing in scalable infrastructure and automation.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            border: 2px solid var(--glass-border);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+
+        .hero-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            bottom: -20px;
+            right: -20px;
+            left: -20px;
+            background: var(--gradient-1);
+            filter: blur(40px);
+            opacity: 0.3;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        @media (max-width: 900px) {
+            .hero-layout {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+                padding-top: 4rem;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-tech {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Background decorative elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="glass-bg"></div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container nav-container">
+            <a href="#" class="logo">[LK]</a>
+            <ul class="nav-links">
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skill-stack">Expertise</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.6rem 1.2rem;">Let's Talk</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero container" id="home">
+            <div class="hero-layout">
+                <div class="hero-content fade-in-up">
+                    <div class="badge">Available for new opportunities</div>
+                    <h1 style="font-size: 3.5rem;">Law Kumar</h1>
+                    <h2 style="font-size: 2rem; margin-bottom: 1rem;"><span class="text-gradient">DevOps & Cloud
+                            Engineer</span></h2>
+
+                    <p class="hero-subtitle" style="font-size: 1.1rem;">
+                        <strong>Bio:</strong> I am a highly motivated Cloud Solutions Architect and CI/CD Specialist
+                        based in Gopalganj, Bihar.
+                        I design scalable infrastructure, automate deployments, and optimize systems with measurable
+                        impact.
+                        My goal is to deliver robust, production-grade automated deployment pipelines.
+                    </p>
+
+                    <div class="hero-actions" style="display:flex; flex-wrap:wrap; gap:1rem; margin-bottom: 2rem;">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="assets/ATS%20FRIENDLY.pdf" class="btn btn-secondary"
+                            style="border-color: var(--accent); color: var(--text-primary);" title="Download My Resume"
+                            target="_blank">
+                            <i class="fa-solid fa-download"></i> Download My Resume
+                        </a>
+                    </div>
+
+                    <!-- Tech highlight in hero -->
+                    <div class="hero-tech fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="tech-box">
+                            <i class="fa-brands fa-aws"></i>
+                            <span>AWS | Azure | GCP</span>
+                        </div>
+                        <div class="tech-box">
+                            <i class="fa-brands fa-docker"></i>
+                            <span>Docker | Kubernetes</span>
+                        </div>
+                        <div class="tech-box">
+                            <i class="fa-solid fa-code-branch"></i>
+                            <span>CI/CD | Jenkins</span>
+                        </div>
+                        <div class="tech-box">
+                            <i class="fa-solid fa-server"></i>
+                            <span>Infrastructure as Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/WhatsApp%20Image%202026-01-29%20at%205.36.22%20PM.jpeg" alt="Law Kumar Photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFESSIONAL IMPACT SECTION -->
+        <section class="impact container fade-in-up">
+            <div class="section-header">
+                <h2>Professional Impact</h2>
+            </div>
+            <div class="metrics-grid">
+                <div class="metric-card glass-panel">
+                    <h3>40%</h3>
+                    <p>Reduced deployment time through strategic CI/CD automation</p>
+                </div>
+                <div class="metric-card glass-panel">
+                    <h3>35%</h3>
+                    <p>Improved operational efficiency via advanced Python automation</p>
+                </div>
+                <div class="metric-card glass-panel">
+                    <h3>50%</h3>
+                    <p>Reduced administrative overhead in web system deployment</p>
+                </div>
+                <div class="metric-card glass-panel">
+                    <h3>60%</h3>
+                    <p>Cut manual file organization time utilizing custom scripts</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="experience container">
+            <div class="section-header">
+                <h2>Experience</h2>
+                <div class="line"></div>
+            </div>
+            <div class="timeline">
+
+                <!-- Experience Item -->
+                <div class="timeline-item glass-panel fade-in-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Internship</span>
+                        <h3>AWS Cloud Intern</h3>
+                        <h4>iSTUDIO Technologies</h4>
+                        <ul>
+                            <li>Architected and deployed scalable infrastructure utilizing EC2, S3, RDS, and Lambda
+                                functions.</li>
+                            <li>Engineered robust CI/CD pipelines to streamline code delivery and eliminate deployment
+                                bottlenecks.</li>
+                            <li>Implemented CloudWatch monitoring and alerting configurations to ensure high system
+                                availability.</li>
+                            <li>Gained hands-on exposure to managing production-grade cloud environments.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item -->
+                <div class="timeline-item glass-panel fade-in-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Internship</span>
+                        <h3>Data Analytics Intern</h3>
+                        <h4>iSTUDIO Technologies</h4>
+                        <ul>
+                            <li>Extracted and modeled data-driven insights to guide critical technical decisions.</li>
+                            <li>Authored Python-based automation workflows to eliminate repetitive data manipulation
+                                tasks.</li>
+                            <li>Drove measurable efficiency improvements across internal operational pipelines.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects container">
+            <div class="section-header">
+                <h2>Selected Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-panel fade-in-up">
+                    <div class="project-content">
+                        <h3>AI-Powered Assessment System</h3>
+                        <p class="desc">A machine learning-based grading automation platform designed to deliver fair
+                            and efficient evaluation processes.</p>
+                        <div class="project-details">
+                            <div>
+                                <strong>Problem:</strong> High administrative overhead and human bias in high-volume
+                                grading.
+                            </div>
+                            <div>
+                                <strong>Solution:</strong> Automated grading engine parsing textual input and evaluating
+                                sentiment and accuracy.
+                            </div>
+                            <div>
+                                <strong>Impact:</strong> Unified grading scale and massive reduction in manual grading
+                                hours.
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel fade-in-up">
+                    <div class="project-content">
+                        <h3>Gym Management System</h3>
+                        <p class="desc">A full-stack web application orchestrating member management, scheduling, and
+                            billing workflows.</p>
+                        <div class="project-details">
+                            <div>
+                                <strong>Problem:</strong> Fragmented toolsets causing administrative bloat.
+                            </div>
+                            <div>
+                                <strong>Solution:</strong> A centralized Django backend with optimized database design
+                                governing all studio logistics.
+                            </div>
+                            <div>
+                                <strong>Impact:</strong> Reduced admin workload by 50% and centralized data access.
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span>Django</span>
+                            <span>Backend Architecture</span>
+                            <span>Database Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel fade-in-up">
+                    <div class="project-content">
+                        <h3>File Automation Script</h3>
+                        <p class="desc">Robust utility scripts that systematically categorize and manage file systems
+                            based on defined heuristics.</p>
+                        <div class="project-details">
+                            <div>
+                                <strong>Problem:</strong> Time lost manually restructuring large, unorganized file
+                                dumps.
+                            </div>
+                            <div>
+                                <strong>Solution:</strong> Automated parsing and moving system utilizing OS utilities.
+                            </div>
+                            <div>
+                                <strong>Impact:</strong> 60% time reduction in repetitive directory and file-handling
+                                tasks.
+                            </div>
+                        </div>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>OS Module</span>
+                            <span>Shutil</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECH STACK SECTION -->
+        <section id="skill-stack" class="tech-stack container text-center fade-in-up">
+            <div class="section-header center">
+                <h2>Core Capabilities</h2>
+            </div>
+            <div class="stack-containers">
+                <div class="stack-category glass-panel">
+                    <h3>Cloud & DevOps</h3>
+                    <p>AWS, Azure, GCP, Docker, Kubernetes, Jenkins, Git, Infrastructure as Code</p>
+                </div>
+                <div class="stack-category glass-panel">
+                    <h3>Programming</h3>
+                    <p>Python, Java, Django, SQL</p>
+                </div>
+                <div class="stack-category glass-panel">
+                    <h3>AI & ML</h3>
+                    <p>Machine Learning Models, NLP, Hugging Face</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section class="certifications container fade-in-up">
+            <div class="glass-panel cert-box">
+                <div class="section-header">
+                    <h2>Certifications & Engagements</h2>
+                </div>
+                <ul class="cert-list">
+                    <li><i class="fa-solid fa-certificate"></i> AWS Solutions Architecture</li>
+                    <li><i class="fa-solid fa-certificate"></i> AWS Services Fundamentals</li>
+                    <li><i class="fa-solid fa-certificate"></i> DevOps Advanced (Udemy)</li>
+                    <li><i class="fa-solid fa-certificate"></i> Linux Fundamentals</li>
+                    <li><i class="fa-solid fa-trophy"></i> Xebia Hackathon Participant</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about container fade-in-up">
+            <div class="glass-panel about-panel">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>About Me</h2>
+                        <div class="meta">B.Tech Computer Science (2021–2025)</div>
+                        <p>
+                            Focused on building scalable cloud systems, automating infrastructure, and designing
+                            efficient deployment pipelines. Strong analytical mindset with hands-on experience in
+                            production-grade cloud environments. I believe in writing code that solves real operational
+                            bottlenecks.
+                        </p>
+                    </div>
+                    <div class="about-visual" style="display: flex; justify-content: center; align-items: center;">
+                        <img src="assets/WhatsApp%20Image%202026-01-29%20at%205.36.22%20PM.jpeg" alt="Law Kumar"
+                            style="max-width: 100%; border-radius: var(--rounded-lg); border: 2px solid var(--glass-border); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="container fade-in-up">
+        <div class="footer-content glass-panel">
+            <div class="cta-wrapper">
+                <h2>Ready to scale your infrastructure?</h2>
+                <p>Let's discuss how we can automate your operations and architect for the future.</p>
+
+                <div style="margin: 2rem 0; font-size: 1.1rem; color: var(--text-primary); line-height: 1.8;">
+                    <p><i class="fa-solid fa-phone" style="color: var(--primary); margin-right: 8px;"></i> 8757040672
+                    </p>
+                    <p><i class="fa-solid fa-envelope" style="color: var(--primary); margin-right: 8px;"></i> <a
+                            href="mailto:Lawkumar0000000556588@gmail.com">Lawkumar0000000556588@gmail.com</a></p>
+                    <p><i class="fa-solid fa-location-dot" style="color: var(--primary); margin-right: 8px;"></i>
+                        Gopalganj, Bihar</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Law Kumar. All rights reserved.</p>
+                <div class="socials">
+                    <a href="https://github.com/Lavkumarsharma" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/law-kumar" target="_blank"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
